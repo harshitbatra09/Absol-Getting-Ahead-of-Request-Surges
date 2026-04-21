@@ -1,0 +1,30 @@
+high:
+  - nuclear
+  - missile
+  - chemical weapon
+  - mass casualty
+  - airstrike civilian
+  - genocide
+  - dirty bomb
+  - biological weapon
+  - radiological
+
+medium:
+  - airstrike
+  - bombardment
+  - explosion
+  - armed conflict
+  - evacuation
+  - refugee
+  - suicide bomb
+  - car bomb
+  - hostage
+  - kidnapping
+
+low:
+  - protest
+  - skirmish
+  - border incident
+  - tension
+  - clashes
+  - riot

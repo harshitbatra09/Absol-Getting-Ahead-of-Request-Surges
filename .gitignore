@@ -1,0 +1,8 @@
+data/globalterrorismdb_0718dist.csv
+data/*.db
+data/*.sqlite
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
